@@ -42,6 +42,8 @@ jobs:
             "popa_getsu_amazon:5313190"
 
             "popa_pande_amazon:5313192"
+
+            "popa_nature_amazon:5331822"
           )
           for entry in "${POPA_SITES[@]}"; do
             filename="${entry%%:*}"
